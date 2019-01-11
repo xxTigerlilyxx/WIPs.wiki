@@ -1,3 +1,54 @@
+How to use Data EXCELerator: 
+
+This Excel utility is useful for when you must manually copy and paste things from the internet or other documents into Excel. Instead of clicking back and forth between your several open windows, just use this to cut out that annoying middle step. The Range Highlighter feature helps you see where your active cell is currently located when you are not actively in Excel. The Range Viewer feature helps you double check what cells you are selecting and the data you are populating into it.
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+|||||||||||||||||||||||||||||||||||||   Excel Controls   ||||||||||||||||||||||||||||||||||||||||				
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+ALT+C = Copy currently highlighted selection and paste into Excel as plain text into single cells
+
+ALT+V = Copy currently highlighted selection and paste array into Excel as rich text into multiple cells
+
+ALT+UP = Move up and select next cell(s) above active cell(s)
+
+ALT+DOWN = Move down and select next cell(s) below active cell(s)
+
+ALT+LEFT = Move left and select next cell(s) the the left of active cell(s)
+
+ALT+RIGHT = Move right and select next cell(s) the right of active cell(s)
+
+ALT+ENTER = Opens an input box you can type in specific text to send to the active cell(s)
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+|||||||||||||||||||||||||||||||||||||||||    Features     ||||||||||||||||||||||||||||||||||||||||||				
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+ALT+SHIFT+R = Toggles on and off Range Viewer feature, which displays Range Address, Value, and Sum next to mouse
+
+ALT+SHIFT+H  = Toggles on and off Range Highlighter feature, which helps you see what cell you are selecting when active in a different window (this feature temporarily disables Excel's undo capability when ON)
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+|||||||||||||||||||||||||||||||||||||   Shutting Down  ||||||||||||||||||||||||||||||||||||||	
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+ALT+END = Closes down Data EXCELerator within 5 seconds
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+|||||||||||||||||||||||||||||||||||||||||||     Notes     ||||||||||||||||||||||||||||||||||||||||||||				
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+• Copy/Paste operations cannot be undone with Data EXCELerator - make backups!
+• After use, Copy/Paste operations will not allow you to use Excel's Undo feature to go back in time
+• Range Highlighter may leave traces of yellow fill if you click around with it ON, especially with large selections
+• Do not type directly into Excel when Range Highlighter is on, it may turn the cell yellow (but you may like that)
+• It's hard to explain the different between the two Copy/Paste operations, but they are both useful
+• Planning to add more features in the future, like Paste Formatting/Values only and highlighting multiple cells like you would with SHIFT+ARROWKEY. I'm open to any suggestions you may have!
+
+• Thanks for using Data EXCELerator! Have fun playing around with it!
+
+
+
 `;[][][][][][][][][][][][][][][][] Data EXCELerator [][][][][][][][][][][][][][][][]; `
 
 `;[][][][][][][][][][][][][][][][] Auto Execute Section [][][][][][][][][][][][][][][][]; `
